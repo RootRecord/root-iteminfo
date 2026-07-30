@@ -14,7 +14,7 @@ mysql:
   min-write-interval-seconds: 120
 
 messages:
-  prefix: "&6[Info] &r"
+  prefix: ""
   players-only: "&cPlayers only."
   no-permission: "&cYou do not have permission."
   unknown-item: "&eUnknown item &f{query}&e. Hold an item or use a material id (e.g. &fdiamond&e)."
